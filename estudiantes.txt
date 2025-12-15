@@ -1,0 +1,6 @@
+11223344,Carlos Rojas,Ingenieria en Informatica,2022
+12345678,Juan Perez,Ingenieria en Computacion,2021
+22259997,Benja,IECI,2025
+44556677,Pedro Sanchez,Ingenieria en Computacion,2023
+87654321,Maria Gonzalez,Ingenieria Civil Industrial,2020
+99887766,Ana Morales,Ingenieria Electronica,2019

@@ -1,0 +1,8 @@
+9780131101630,The UNIX Programming Environment,Brian Kernighan,Sistemas Operativos,2,1
+9780131103627,The C Programming Language,Dennis Ritchie,Programacion,5,2
+9780132350884,Clean Code,Robert Martin,Ingenieria de Software,4,0
+9780134494166,Computer Systems,A. Bryant,Arquitectura,4,0
+9780134685991,Effective Java,Joshua Bloch,Programacion,2,1
+9780201633610,Design Patterns,Erich Gamma,Ingenieria de Software,3,1
+9780262033848,Introduction to Algorithms,Thomas Cormen,Algoritmos,6,3
+9780596007126,Head First Design Patterns,Eric Freeman,Ingenieria de Software,3,2
